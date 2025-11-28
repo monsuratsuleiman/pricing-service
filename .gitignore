@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+
+# Rust
+target/
+Cargo.lock
+
+# Load test reports (keep directory, ignore reports)
+load-test/reports/*.html
+load-test/reports/*.json
+!load-test/reports/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
