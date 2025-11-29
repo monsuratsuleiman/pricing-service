@@ -37,8 +37,12 @@ services:
       - TARGET_URL=http://nginx:80
       - ITERATIONS=${ITERATIONS:-500000}
       - VUS=${VUS:-100}
-    depends_on:
-      - nginx
     profiles:
       - test
+    networks:
+      - default
     command: run /scripts/test.js
+
+networks:
+  default:
+    name: pricing-service-network
